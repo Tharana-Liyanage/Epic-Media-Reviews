@@ -1,11 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Epic Media Reviews</title>
 </head>
+
 <body>
-    
+    <h1>🎮 Epic Media:Movies & Games Arena</h1>
+    <p>Your ultimate destination for honest reviews, ratings, and stats.</p>
+    <hr>
+    <h2>🔥 Featured Reviews (Click to Expand)</h2>
+    <ul class="triangle-list">
+        <li><b>Review 1:Grand Theft Auto V (Video Game)</b></li><br>
+        <li><b>Review 2:Interstellar (Sci-Fi Movie)</b></li>
+    </ul>
+    <hr>
+    <h2>📊 Current Ratings & System Stats</h2>
+    <p><b>User Ratings:</b></p>
+    <style>
+        progress {
+            accent-color: #007BFF;
+        }
+        progress.green-bar {
+            accent-color: #28a745;
+        }
+    </style>
+    <p>GTA V community Score: <progress class="green-bar" value="92" max="100"></progress> (9.2/10) </p>
+    <p>Interstellar IMDB Score: <progress class="green-bar" value="87" max="100"></progress> (8.7/10)</p>
+    <br><br>
+    <p><b>System Stats:</b></p>
+    <p>Downloading Next Game Patch: <progress value="75" max="100"></progress> (75% Complete)</p>
+    <p>Server Optimization Process: <progress value="30" max="100"></progress> (30% Complete)</p>
+    <hr>
+    <h2>🖨️ Quick Community Poll</h2>
+    <p>What is your current favorite gaming platform?</p>
+    <p>Type or Select your Gaming Device:</p>
+    <select>
+        <option value="Nintendo Switch">Nintendo Switch</option>
+        <option value="PS5">PS5</option>
+        <option value="Xbox Series X">Xbox Series X</option>
+    </select>
+    <br><br>
+    <p>Rate your gaming setup excitement level:</p>
+    <p>Low<input type="range" min="0" max="10" value="5">High</p>
+    <input type="submit" value="Cast Vote">
+    <hr>
+    <p>Created by ICT Students Group | Powerd by HTML5 semantic elements</p>
 </body>
+
 </html>
